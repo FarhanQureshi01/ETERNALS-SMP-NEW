@@ -45,7 +45,7 @@ const CONFIG = {
         },
 
         {
-            name: "PlayerOne",
+            name: "Draven",
             image: "images/players/player1.png"
         },
 
@@ -83,7 +83,7 @@ const CONFIG = {
         },
 
         {
-            name: "AdminName",
+            name: "Draven",
             role: "ADMIN",
             image: "images/players/admin.png"
         },
