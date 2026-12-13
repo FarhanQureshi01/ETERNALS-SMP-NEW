@@ -30,7 +30,7 @@ const CONFIG = {
 
     owner: "Farhan",
 
-    discord: "https://discord.com/",
+    discord: "https://discord.gg/2JExghAaA",
 
     youtube: "https://youtube.com/@btwfenix?si=yOpI0d2MUn-d85Zo",
 
